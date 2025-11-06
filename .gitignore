@@ -1,0 +1,92 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.package_config.json
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.flutter-plugins-dependencies
+.dart_tool/
+pubspec.lock    # keep for apps if you want deterministic builds; remove this line if you're creating a package
+
+# Build outputs
+build/
+**/build/
+.flutter_build/
+generated_plugin_registrant.dart
+
+# Android
+android/.gradle/
+android/app/**/local.properties
+/local.properties
+**/local.properties
+*.keystore
+
+# iOS / macOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner/Generated.xcconfig
+macos/Pods/
+macos/.symlinks/
+
+# Xcode
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+
+# Visual Studio Code
+.vscode/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Gradle
+.gradle/
+gradle-app.setting
+**/gradle-wrapper.properties
+
+# CocoaPods
+Podfile.lock
+
+# Misc
+.DS_Store
+*.log
+*.tmp
+*.swp
+*.swo
+thumbs.db
+
+# Coverage and reports
+coverage/
+coverage/lcov.info
+reports/
+
+# OS generated files
+*.class
+*.dll
+*.exe
+*.out
+
+# Secrets / local env
+.env
+.env.*.local
+secrets.json
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
